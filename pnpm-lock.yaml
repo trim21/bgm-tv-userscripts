@@ -12,11 +12,11 @@ importers:
         specifier: 9.0.0
         version: 9.0.0
       diff2html:
-        specifier: 3.4.56
-        version: 3.4.56
+        specifier: 3.5.0
+        version: 3.5.0
       jquery:
-        specifier: 4.0.0
-        version: 4.0.0
+        specifier: 4.1.0
+        version: 4.1.0
       lodash:
         specifier: 4.18.1
         version: 4.18.1
@@ -1362,13 +1362,9 @@ packages:
     resolution: {integrity: sha512-TLz+x/vEXm/Y7P7wn1EJFNLxYpUD4TgMosxY6fAVJUnJMbupHBOncxyWUG9OpTaH9EBD7uFI5LfEgmMOc54DsA==}
     engines: {node: '>=8'}
 
-  diff2html@3.4.56:
-    resolution: {integrity: sha512-u9gfn+BlbHcyO7vItCIC4z49LJDUt31tODzOfAuJ5R1E7IdlRL6KjugcB9zOpejD+XiR+dDZbsnHSQ3g6A/u8A==}
+  diff2html@3.5.0:
+    resolution: {integrity: sha512-02PG+1vLbrKHWMHb1/wcQiq3tF1tx2p6FZgH35ZYYZTSg6w9NJuyi+TZbFvlFmH8bAuMr/xJk5uSAKwfOhn9eg==}
     engines: {node: '>=12'}
-
-  diff@8.0.4:
-    resolution: {integrity: sha512-DPi0FmjiSU5EvQV0++GFDOJ9ASQUVFh5kD+OzOnYdi7n3Wpm9hWWGfB/O2blfHcMVTL5WkQXSnRiK9makhrcnw==}
-    engines: {node: '>=0.3.1'}
 
   diff@9.0.0:
     resolution: {integrity: sha512-svtcdpS8CgJyqAjEQIXdb3OjhFVVYjzGAPO8WGCmRbrml64SPw/jJD4GoE98aR7r25A0XcgrK3F02yw9R/vhQw==}
@@ -1784,8 +1780,8 @@ packages:
     resolution: {integrity: sha512-T2UbfbBEF32wiepXIsMlTW9+dDYC6wMh/t/vYA4tuOMKqWz/n3vr1NFSxQiyP+zk2mXsoMA/i/7qV6LKut1t1A==}
     engines: {node: '>= 0.4'}
 
-  highlight.js@11.11.1:
-    resolution: {integrity: sha512-Xwwo44whKBVCYoliBQwaPvtd/2tYFkRQtXDWj1nackaV2JPXx3L0+Jvd8/qCJ2p+ML0/XVkJ2q+Mr+UVdpJK5w==}
+  highlight.js@11.12.0:
+    resolution: {integrity: sha512-nbfWpyRMcMrPMmDwJB+dhX/eiaPKtc2RB+0QZskqJ3WjRA/FDS0e9hZrx8EC/lbEv8gXy98FcDbNa/dspAaJMg==}
     engines: {node: '>=12.0.0'}
 
   hookified@1.15.1:
@@ -2109,8 +2105,8 @@ packages:
       node-notifier:
         optional: true
 
-  jquery@4.0.0:
-    resolution: {integrity: sha512-TXCHVR3Lb6TZdtw1l3RTLf8RBWVGexdxL6AC8/e0xZKEpBflBsjh9/8LXw+dkNFuOyW9B7iB3O1sP7hS0Kiacg==}
+  jquery@4.1.0:
+    resolution: {integrity: sha512-tnN2N83S+xD3yhmdBP4nnJ1XOO0Fl586rG23FA5h/JAe8XN3W9a1zGwDMltBptn+UpcqEKicnO61+jQ0EiF2fw==}
 
   js-tokens@4.0.0:
     resolution: {integrity: sha512-RdJUflcE3cUzKiMqQgsCu06FPu9UdIJO0beYbPhHN4k6apgJtifcoCtT9bcxOpYBtpD2kCM6Sbzg4CausW/PKQ==}
@@ -4323,14 +4319,12 @@ snapshots:
 
   detect-newline@3.1.0: {}
 
-  diff2html@3.4.56:
+  diff2html@3.5.0:
     dependencies:
       '@profoundlogic/hogan': 3.0.4
-      diff: 8.0.4
+      diff: 9.0.0
     optionalDependencies:
-      highlight.js: 11.11.1
-
-  diff@8.0.4: {}
+      highlight.js: 11.12.0
 
   diff@9.0.0: {}
 
@@ -4860,7 +4854,7 @@ snapshots:
     dependencies:
       function-bind: 1.1.2
 
-  highlight.js@11.11.1:
+  highlight.js@11.12.0:
     optional: true
 
   hookified@1.15.1: {}
@@ -5348,7 +5342,7 @@ snapshots:
 
   jest-worker@27.5.1:
     dependencies:
-      '@types/node': 26.6.6
+      '@types/node': 26.6.11
       merge-stream: 2.0.0
       supports-color: 8.1.1
 
@@ -5373,7 +5367,7 @@ snapshots:
       - supports-color
       - ts-node
 
-  jquery@4.0.0: {}
+  jquery@4.1.0: {}
 
   js-tokens@4.0.0: {}
 
