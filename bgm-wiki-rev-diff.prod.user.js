@@ -12,11 +12,11 @@
 // @match               https://bgm.tv/subject/*/edit*
 // @match               https://bangumi.tv/subject/*/edit*
 // @match               https://chii.in/subject/*/edit*
-// @require             https://cdn.jsdelivr.net/npm/jquery@4.0.0/dist/jquery.min.js
-// @require             https://cdn.jsdelivr.net/npm/diff2html@3.4.56/bundles/js/diff2html.min.js
+// @require             https://cdn.jsdelivr.net/npm/jquery@4.1.0/dist/jquery.min.js
+// @require             https://cdn.jsdelivr.net/npm/diff2html@3.5.0/bundles/js/diff2html.min.js
 // @require             https://cdn.jsdelivr.net/npm/diff@9.0.0/dist/diff.min.js
 // @require             https://cdn.jsdelivr.net/npm/lodash@4.18.1/lodash.min.js
-// @resource            diff2html https://cdn.jsdelivr.net/npm/diff2html@3.4.56/bundles/css/diff2html.min.css
+// @resource            diff2html https://cdn.jsdelivr.net/npm/diff2html@3.5.0/bundles/css/diff2html.min.css
 // @grant               GM.getResourceUrl
 // @grant               GM.registerMenuCommand
 // @grant               GM.setValue
