@@ -1,13 +1,12 @@
+# Migrated from .github/mergify.yml by maintenance-bot
 merge_queue:
   max_parallel_checks: 1
-  queued_label: 'ci:queued'
-  dequeued_label: 'ci:dequeued'
-
+  queued_label: ci:queued
+  dequeued_label: ci:dequeued
 queue_rules:
   - name: default
     update_method: merge
     merge_method: squash
-
 pull_request_rules:
   - name: label conflicts
     conditions:
@@ -16,20 +15,19 @@ pull_request_rules:
       label:
         toggle:
           - conflict
-
   - name: Automatic merge on approval
     conditions:
       - or:
-          - '#approved-reviews-by>=1'
-          - label=ci:auto-merge
+          - approved-count >= 1
+          - label == ci:auto-merge
       - not:
           and:
-            - 'head*=renovate/lockfile-maintenance-*'
-            - 'created-at>24h ago'
-      - base=master
-      - check-success=lint
-      - check-success=test
-      - check-success=build
+            - head =* renovate/lockfile-maintenance-*
+            - created-at < 24h ago
+      - base == master
+      - check[lint] == success
+      - check[test] == success
+      - check[build] == success
     actions:
       queue:
         name: default
